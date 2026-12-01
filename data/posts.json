@@ -1,7 +1,7 @@
 [{
-  "id": "week-8",
-  "date": "2026-11-30",
-  "week": "Sem 1 · Week 8",
+  "id": "week-9",
+  "date": "2026-12-07",
+  "week": "Sem 1 · Week 9",
   "category": "",
   "title": "",
   "excerpt": "",
@@ -25,7 +25,33 @@
     }
   ]
 },
-  {
+{
+  "id": "sem1-week-8-academic-integrity-ai",
+  "date": "2026-11-30",
+  "week": "Sem 1 · Week 8",
+  "category": "Engineering Ethics",
+  "title": "Academic Integrity in the Age of AI",
+  "excerpt": "Dr. Ahmad Salahuddin Mohd Harithuddin's Week 8 seminar at Auditorium Radin Umar and our scenario-based ethics discussions challenged us to examine how our everyday AI habits in university shape our future integrity as engineers.",
+  "cover": "assets/images/posts/sem1/week8/week8-poster.jpeg",
+  "coverAlt": "ENG3111 Engineering Seminar poster on Academic Integrity in the Age of AI",
+  "readTime": "4 min read",
+  "content": [
+    "In Week 8 of **ENG3111 (`FAC W8`)**, we gathered at **Auditorium Radin Umar** for an engineering seminar tackling one of the most pressing questions facing students today: **\"Academic Integrity in the Age of AI — How do the choices we make with AI today shape the professionals we become?\"** Following the talk, we moved into breakout rooms for scenario-based discussions examining how generative AI tools like **ChatGPT** and **Copilot** intersect with academic honesty and engineering ethics.",
+    "### Seminar Snapshot: Academic Integrity in the Age of AI",
+    "- **Session Details:** Held on **Monday, 30 November 2026 (2:00 PM – 3:00 PM)** at **Auditorium Radin Umar, Faculty of Engineering, UPM**, followed by breakout group discussions from **3:15 PM to 5:00 PM**.",
+    "- **Guest Speaker:** **Dr. Ahmad Salahuddin Mohd Harithuddin** — Senior Lecturer, **Department of Aerospace Engineering**, Faculty of Engineering, UPM.",
+    "- **Core Theme:** Upholding the core pillars of academic integrity—**honesty, trust, fairness, respect, responsibility, courage, and professionalism**—when navigating rapid advances in generative AI.",
+    "### Breakout Discussions: Navigating Ethical Boundaries with AI",
+    "- **Defining Plagiarism & Cheating in the AI Era:** We debated real-world student scenarios to draw clear lines between legitimate learning support and academic dishonesty, recognizing that submitting uncredited or unverified AI-generated work undermines genuine skill mastery.",
+    "- **AI as a Learning Assistant, Not a Crutch:** Generative AI can accelerate brainstorming, debugging, and concept exploration, but outsourcing critical thinking weakens the core analytical judgment we are here to build.",
+    "- **Accountability & Technical Verification:** Engineers cannot blame an algorithm for flawed calculations, hallucinated references, or buggy code—every design decision and technical claim remains our personal responsibility.",
+    "### Reflections for My CCSE Journey & Future Career",
+    "- **Transparency & Ethical Attribution:** Being honest about where and how AI tools were used—while respecting strict originality rules—builds the foundation of academic and workplace trust.",
+    "- **From Classroom Habits to Engineering Ethics:** The shortcuts we resist or normalize during our **Computer and Communication Systems Engineering (CCSE)** degree directly shape our professional reliability when public safety, critical infrastructure, and real systems are on the line.",
+    "Walking out of Week 8, my personal rule for AI is straightforward: use it to question, test, and sharpen my own understanding—never to bypass the learning process itself."
+  ]
+},
+{
   "id": "sem1-week-7-multidisciplinary-engineering",
   "date": "2026-11-23",
   "week": "Sem 1 · Week 7",
